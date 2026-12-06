@@ -4,7 +4,7 @@
 
 **Four videos. One screen. Your controls.**
 
-[English](#english) · [فارسی](#فارسی) · [Download and releases](https://github.com/mohammadrezasmz2/MultiVideoPro/releases)
+[English](#english) · [فارسی](#فارسی) · [Check APK availability](https://github.com/mohammadrezasmz2/MultiVideoPro/releases)
 
 ## English
 
@@ -93,3 +93,10 @@ The manifest declares media-reading permissions and no Internet permission. Actu
 **اگر برنامه برایتان مفید است، با یک ⭐ Star و معرفی آن به دوستانتان از پروژه حمایت کنید.**
 
 [ارسال بازخورد و گزارش مشکل](https://github.com/mohammadrezasmz2/MultiVideoPro/issues)
+
+## Related projects
+
+- [FolderLock-Android](https://github.com/mohammadrezasmz2/FolderLock-Android) — Android folder-locking utility; see its security notes.
+- [QR-Clip](https://github.com/mohammadrezasmz2/QR-Clip) — Transfer text from a desktop browser to a phone using QR codes.
+
+[Browse all projects](https://github.com/mohammadrezasmz2?tab=repositories)
