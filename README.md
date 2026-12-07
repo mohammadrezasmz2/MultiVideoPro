@@ -1,10 +1,14 @@
-# MultiVideo Pro — Android Multi-Video Player
+# MultiVideo Pro — Android Multi-Video Player for Up to 4 Videos
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white) ![Version](https://img.shields.io/badge/version-1.3.0-blue) ![Videos](https://img.shields.io/badge/videos-up%20to%204-purple)
 
 **Four videos. One screen. Your controls.**
 
-[English](#english) · [فارسی](#فارسی) · [Check APK availability](https://github.com/mohammadrezasmz2/MultiVideoPro/releases)
+[English](#english) · [فارسی](#فارسی) · [Release details](https://github.com/mohammadrezasmz2/MultiVideoPro/releases/tag/v1.3.0)
+
+[![Download MultiVideo Pro 1.3.0 APK](https://img.shields.io/badge/Download-Android%20APK%20v1.3.0-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mohammadrezasmz2/MultiVideoPro/releases/download/v1.3.0/MultiVideoPro-v1.3.0.apk)
+
+**[Download APK / دانلود مستقیم](https://github.com/mohammadrezasmz2/MultiVideoPro/releases/download/v1.3.0/MultiVideoPro-v1.3.0.apk)** · 71.2 KiB · Android 8+ · Pre-release
 
 ## English
 
@@ -31,9 +35,9 @@ Sports technique review, educational videos, comparing different camera angles, 
 
 ### Download and installation
 
-Check the [repository files](https://github.com/mohammadrezasmz2/MultiVideoPro) or [Releases](https://github.com/mohammadrezasmz2/MultiVideoPro/releases) for **MultiVideoPro-v1.3.0.apk**. If the APK is not listed yet, distribution is pending.
+The Android APK is available in the published [v1.3.0 pre-release](https://github.com/mohammadrezasmz2/MultiVideoPro/releases/tag/v1.3.0). Runtime testing has not been independently completed.
 
-1. Download the APK once available.
+1. [Download MultiVideo Pro v1.3.0 APK](https://github.com/mohammadrezasmz2/MultiVideoPro/releases/download/v1.3.0/MultiVideoPro-v1.3.0.apk).
 2. Open it on Android 8.0 or later. If needed, allow installation from the trusted app used to open the APK.
 3. Grant access to your videos when requested; add clips and choose a layout.
 
@@ -82,7 +86,7 @@ The manifest declares media-reading permissions and no Internet permission. Actu
 
 ### دانلود و نصب
 
-فایل MultiVideoPro-v1.3.0.apk را پس از انتشار از [مخزن](https://github.com/mohammadrezasmz2/MultiVideoPro) یا [بخش Releases](https://github.com/mohammadrezasmz2/MultiVideoPro/releases) دریافت کنید. اگر فایل هنوز نمایش داده نمی‌شود، انتشار آن در انتظار تکمیل است.
+فایل نصب نسخه آزمایشی ۱.۳.۰ منتشر شده است. [دانلود مستقیم APK](https://github.com/mohammadrezasmz2/MultiVideoPro/releases/download/v1.3.0/MultiVideoPro-v1.3.0.apk) · [توضیحات انتشار](https://github.com/mohammadrezasmz2/MultiVideoPro/releases/tag/v1.3.0).
 
 ۱. فایل APK را دانلود کنید.
 ۲. آن را در اندروید ۸ یا بالاتر باز کنید. در صورت نیاز، مجوز نصب از منبع مورداعتماد را فعال کنید.
